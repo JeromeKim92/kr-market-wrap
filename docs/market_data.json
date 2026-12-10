@@ -1,26 +1,26 @@
 {
   "market": {
     "kospi": {
-      "value": "5,260.88",
-      "chg_pct": "-1.27%",
-      "chg_abs": "-67.53 pts"
+      "value": "5,351.09",
+      "chg_pct": "+1.71%",
+      "chg_abs": "+90.21 pts"
     },
     "kosdaq": {
-      "value": "724.63",
-      "chg_pct": "-0.67%",
-      "chg_abs": "-4.90 pts"
+      "value": "733.78",
+      "chg_pct": "+1.26%",
+      "chg_abs": "+9.15 pts"
     },
     "usdkrw": {
-      "value": "1,318",
-      "chg_pct": "+0.46%",
-      "chg_abs": "+6 KRW"
+      "value": "1,328",
+      "chg_pct": "+0.78%",
+      "chg_abs": "+10 KRW"
     }
   },
-  "highlight": "<strong>Korean market</strong> — KOSPI -1.27%, KOSDAQ -0.67%.",
+  "highlight": "<strong>Korean market</strong> — KOSPI +1.71%, KOSDAQ +1.26%.",
   "gainers": [],
   "losers": [],
   "strong_sectors": [],
   "weak_sectors": [],
-  "_built_at": "2026-12-10 07:10",
-  "_date_label": "Thu, Dec 10, 2026"
+  "_built_at": "2026-12-11 08:50",
+  "_date_label": "Fri, Dec 11, 2026"
 }
