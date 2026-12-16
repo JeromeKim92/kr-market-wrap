@@ -1,9 +1,6 @@
 name: Korea Market Wrap — Daily Build
 
 on:
-  schedule:
-    # 16:00 KST = 07:00 UTC, Mon–Fri
-    - cron: "0 7 * * 1-5"
   workflow_dispatch:
 
 permissions:
